@@ -22,7 +22,7 @@ internal class Program
 
         //Console.WriteLine(StringFunctions.CountUpperCaseLetters("AaAaAaA"));
 
-
+        //
         //string s = "A";
         //s += "B";
 
